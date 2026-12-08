@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · A.U.R.A.</title>
+<meta name="description" content="Política de privacidad de A.U.R.A., panel personal de automatización del hogar.">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Rajdhani:wght@500;600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="envoltura">
+  <header class="cab">
+    <img src="icono.png" alt="Ícono de A.U.R.A.">
+    <div><h1>A.U.R.A.</h1><p>Política de privacidad</p></div>
+  </header>
+  <nav aria-label="Secciones">
+    <a href="./">Inicio</a><a href="privacidad.html" aria-current="page">Privacidad</a><a href="terminos.html">Términos</a>
+  </nav>
+
+  <main class="panel">
+    <p class="nota">Última actualización: 8 de diciembre de 2026</p>
+
+    <h2>Quién usa A.U.R.A.</h2>
+    <p>A.U.R.A. es un panel personal de automatización del hogar. Corre en una Raspberry Pi propiedad de su único usuario, que es también su desarrollador. No es un servicio para el público: nadie más tiene cuenta y no se recopilan datos de otras personas.</p>
+
+    <h2>Datos de Google a los que accede</h2>
+    <p>Solo cuando el dueño conecta su propia cuenta de Google y lo autoriza, A.U.R.A. accede a:</p>
+    <ul>
+      <li><b>Google Calendar</b>: la lista de sus calendarios y los eventos de esos calendarios (título, fecha y hora, lugar, descripción, recordatorios, enlace de Google Meet y propiedades de «Fuera de la oficina», «Tiempo de enfoque» y «Ubicación de trabajo»).</li>
+      <li><b>Google Tasks</b>: sus listas de tareas y las tareas con fecha.</li>
+    </ul>
+
+    <h2>Para qué se usan</h2>
+    <ul>
+      <li>Para mostrar la agenda y las tareas en el panel del propio dueño.</li>
+      <li>Para crear, editar, completar o borrar eventos y tareas cuando el dueño lo pide desde el panel.</li>
+    </ul>
+    <p>Los datos no se usan para publicidad ni para entrenar modelos de inteligencia artificial, no se venden y no se comparten con terceros.</p>
+
+    <h2>Dónde se guardan</h2>
+    <p>Los tokens de autorización y una copia temporal de los eventos y tareas se guardan <b>únicamente en la Raspberry Pi del dueño</b>, en archivos que solo su usuario puede leer. Las conexiones con Google se hacen por HTTPS directamente desde la Raspberry Pi. No existe un servidor central ni una base de datos externa.</p>
+
+    <h2>Cómo borrar los datos</h2>
+    <ul>
+      <li>Desde el panel: <b>Ajustes → Google Calendar → Desconectar</b> borra los tokens y la copia de los eventos de esa cuenta.</li>
+      <li>Desde Google: en <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> se puede quitar el acceso de A.U.R.A. en cualquier momento.</li>
+    </ul>
+
+    <h2>Uso limitado de los datos de Google</h2>
+    <p>El uso y la transferencia de la información que A.U.R.A. recibe de las APIs de Google cumplen con la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de datos de usuario de los servicios de las APIs de Google</a>, incluidos los requisitos de uso limitado (<i>Limited Use</i>).</p>
+
+    <h2>Otros servicios</h2>
+    <p>El panel también puede conectarse a otros servicios del dueño, como Spotify y sus aparatos inteligentes. Esos datos se manejan de la misma forma: solo se guardan en la Raspberry Pi y solo se usan para el panel.</p>
+
+    <h2>Contacto</h2>
+    <p>Para cualquier duda sobre esta política, escribe al correo de soporte que aparece en la pantalla de autorización de Google de A.U.R.A.</p>
+
+    <h2>English summary</h2>
+    <p class="nota">A.U.R.A. is a personal home-automation dashboard running on its owner's Raspberry Pi. With the owner's consent it reads and manages their own Google Calendar events and Google Tasks only to display and edit them in their dashboard. Data and tokens are stored only on that device, are never sold, shared or used for advertising or AI training, and can be deleted by disconnecting the account in the dashboard or at myaccount.google.com/permissions. A.U.R.A.'s use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+  </main>
+
+  <footer>A.U.R.A. · proyecto personal de automatización del hogar</footer>
+</div>
+</body>
+</html>
